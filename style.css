@@ -1,0 +1,38 @@
+body{
+    text-align: center;
+}
+button,#form input[type='submit'] {
+    align-items: center;
+    background: red;
+    color: antiquewhite;
+    padding: 15px 40px;
+    font-size: 24px;
+    border-radius: 8px;
+    border: 0.5px;
+    /* font-weight: 500; */
+
+}
+button:hover,#form input[type='submit']:hover{
+    background: rebeccapurple;
+}
+#form{
+    width: 90%;
+    padding: 3%;
+}
+#form label{
+    display: block;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    text-align: left;
+}
+#form input,textarea{
+    width: 90%;
+    padding: 10px 4%;
+
+}
+#form input[type='submit']{
+    width: 40%;
+    padding: 10px 4%;
+    margin-top: 10px;
+    
+}
